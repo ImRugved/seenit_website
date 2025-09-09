@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SEEN IT | Get in Touch</title>
+    <meta name="description" content="Contact SEEN IT for AI solutions, demos, partnerships, or support. Reach out to our team of AI experts for healthcare, finance, and enterprise solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">SEEN IT</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="case-studies.html">Case Studies</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <a href="contact.html" class="btn btn-primary">Request a Demo</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Let's Build the Future Together</h1>
+                <p>Ready to transform your business with AI? Our team of experts is here to help you discover the perfect AI solution for your unique challenges.</p>
+                <div class="hero-actions">
+                    <a href="#contact-form" class="btn btn-primary">Get Started</a>
+                    <a href="#office-info" class="btn btn-outline">Visit Our Office</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=800&h=600&auto=format&fit=crop&q=80" alt="Contact Us" class="animate-on-scroll">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Options -->
+    <section class="section">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 class="section-title">How Can We Help You?</h2>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto;">Choose the best way to connect with our team based on your needs.</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card" style="text-align: center;">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1560472355-536de3962603?w=400&h=300&auto=format&fit=crop&q=80" alt="Request a Demo">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">🚀</div>
+                    <h3>Request a Demo</h3>
+                    <p>See our AI solutions in action with a personalized demonstration tailored to your industry and use case.</p>
+                    <a href="#demo-form" class="btn btn-primary" style="margin-top: 1rem;">Schedule Demo</a>
+                </div>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=300&auto=format&fit=crop&q=80" alt="Business Inquiry">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">💼</div>
+                    <h3>Business Inquiry</h3>
+                    <p>Discuss partnerships, enterprise solutions, or custom AI development projects with our business team.</p>
+                    <a href="#business-form" class="btn btn-primary" style="margin-top: 1rem;">Contact Sales</a>
+                </div>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1556484687-30636164638b?w=400&h=300&auto=format&fit=crop&q=80" alt="Technical Support">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">🔧</div>
+                    <h3>Technical Support</h3>
+                    <p>Get help with existing products, technical questions, or implementation support from our experts.</p>
+                    <a href="#support-form" class="btn btn-primary" style="margin-top: 1rem;">Get Support</a>
+                </div>
+            </div>
+            
+            <div class="card" style="text-align: center;">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&h=300&auto=format&fit=crop&q=80" alt="General Inquiry">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">🤝</div>
+                    <h3>General Inquiry</h3>
+                    <p>Have questions about our company, research, or want to explore collaboration opportunities?</p>
+                    <a href="#contact-form" class="btn btn-primary" style="margin-top: 1rem;">Send Message</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="section" style="background: var(--surface-color);">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Get in Touch</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 2rem;">Fill out the form and our team will get back to you within 24 hours. We're here to answer your questions and help you discover how AI can transform your business.</p>
+                
+                <div style="margin-bottom: 2rem;">
+                    <h4 style="margin-bottom: 1rem;">📞 Quick Contact</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">Phone: +91 98765 43210</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">Email: contact@seenit.ai</p>
+                    <p style="color: var(--text-secondary);">Response Time: Within 24 hours</p>
+                </div>
+                
+                <div>
+                    <h4 style="margin-bottom: 1rem;">🕒 Business Hours</h4>
+                    <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">Monday - Friday: 9:00 AM - 6:00 PM IST</p>
+                    <p style="color: var(--text-secondary); margin-bottom: 0.5rem;">Saturday: 10:00 AM - 2:00 PM IST</p>
+                    <p style="color: var(--text-secondary);">Sunday: Closed</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <form class="contact-form">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                        <div>
+                            <label for="firstName" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                        </div>
+                        <div>
+                            <label for="lastName" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                        </div>
+                    </div>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <label for="email" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Email Address *</label>
+                        <input type="email" id="email" name="email" required style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                    </div>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <label for="company" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Company</label>
+                        <input type="text" id="company" name="company" style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                    </div>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <label for="phone" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                    </div>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <label for="inquiry" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Inquiry Type *</label>
+                        <select id="inquiry" name="inquiry" required style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                            <option value="">Select inquiry type</option>
+                            <option value="demo">Request a Demo</option>
+                            <option value="business">Business Partnership</option>
+                            <option value="support">Technical Support</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="careers">Careers</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <label for="industry" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Industry</label>
+                        <select id="industry" name="industry" style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease;">
+                            <option value="">Select your industry</option>
+                            <option value="healthcare">Healthcare</option>
+                            <option value="finance">Finance & Banking</option>
+                            <option value="retail">Retail & E-commerce</option>
+                            <option value="manufacturing">Manufacturing</option>
+                            <option value="education">Education</option>
+                            <option value="government">Government</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <label for="message" style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Message *</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell us about your project, challenges, or how we can help you..." style="width: 100%; padding: 0.75rem; border: 2px solid var(--border-color); border-radius: 0.5rem; background: var(--bg-color); color: var(--text-color); transition: border-color 0.3s ease; resize: vertical;"></textarea>
+                    </div>
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                            <input type="checkbox" required style="width: 1rem; height: 1rem;">
+                            <span style="font-size: 0.9rem; color: var(--text-secondary);">I agree to the <a href="#" style="color: var(--primary-color);">Privacy Policy</a> and <a href="#" style="color: var(--primary-color);">Terms of Service</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Office Information -->
+    <section id="office-info" class="section">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 class="section-title">Visit Our Office</h2>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto;">Located in Pune's thriving tech ecosystem, our office is designed for innovation and collaboration.</p>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+            <div class="card">
+                <h3 style="margin-bottom: 2rem;">Office Details</h3>
+                
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">📍</div>
+                        <div>
+                            <p style="font-weight: 600;">Address</p>
+                            <p style="color: var(--text-secondary);">SEEN IT Pvt Ltd<br>Tech Park, Hinjewadi<br>Pune, Maharashtra 411057<br>India</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">🚗</div>
+                        <div>
+                            <p style="font-weight: 600;">Parking</p>
+                            <p style="color: var(--text-secondary);">Free visitor parking available<br>Electric vehicle charging stations</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 2rem;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem;">
+                        <div style="width: 40px; height: 40px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;">🚌</div>
+                        <div>
+                            <p style="font-weight: 600;">Public Transport</p>
+                            <p style="color: var(--text-secondary);">Bus stop: 2 minutes walk<br>Metro station: 10 minutes drive</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="#contact-form" class="btn btn-primary">Schedule a Visit</a>
+            </div>
+            
+            <div>
+                <h3 style="margin-bottom: 2rem;">Office Features</h3>
+                
+                <div class="cards-grid" style="grid-template-columns: 1fr;">
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--surface-color); border-radius: 0.5rem; margin-bottom: 1rem;">
+                        <div style="font-size: 1.5rem;">🏢</div>
+                        <div>
+                            <p style="font-weight: 600;">Modern Workspace</p>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">Open collaboration areas and private meeting rooms</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--surface-color); border-radius: 0.5rem; margin-bottom: 1rem;">
+                        <div style="font-size: 1.5rem;">🖥️</div>
+                        <div>
+                            <p style="font-weight: 600;">AI Demo Lab</p>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">Interactive demonstrations of our AI solutions</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--surface-color); border-radius: 0.5rem; margin-bottom: 1rem;">
+                        <div style="font-size: 1.5rem;">☕</div>
+                        <div>
+                            <p style="font-weight: 600;">Refreshment Area</p>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">Complimentary coffee, tea, and snacks</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; align-items: center; gap: 1rem; padding: 1rem; background: var(--surface-color); border-radius: 0.5rem;">
+                        <div style="font-size: 1.5rem;">🔒</div>
+                        <div>
+                            <p style="font-weight: 600;">Secure Environment</p>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">Enterprise-grade security and privacy measures</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--surface-color);">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto;">Quick answers to common questions about our services and processes.</p>
+        </div>
+        
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div class="card" style="margin-bottom: 1rem;">
+                <h4 style="margin-bottom: 1rem;">How quickly can you implement an AI solution?</h4>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Implementation timelines vary based on complexity, but most projects are completed within 2-6 months. We provide detailed timelines during our initial consultation.</p>
+            </div>
+            
+            <div class="card" style="margin-bottom: 1rem;">
+                <h4 style="margin-bottom: 1rem;">Do you offer ongoing support and maintenance?</h4>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Yes, we provide comprehensive support packages including monitoring, updates, and optimization to ensure your AI systems continue performing at their best.</p>
+            </div>
+            
+            <div class="card" style="margin-bottom: 1rem;">
+                <h4 style="margin-bottom: 1rem;">Can you integrate with our existing systems?</h4>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Absolutely. Our solutions are designed to integrate seamlessly with existing infrastructure through APIs, databases, and standard protocols.</p>
+            </div>
+            
+            <div class="card" style="margin-bottom: 1rem;">
+                <h4 style="margin-bottom: 1rem;">What industries do you specialize in?</h4>
+                <p style="color: var(--text-secondary); line-height: 1.6;">We specialize in healthcare, finance, and enterprise solutions, but our expertise extends to retail, manufacturing, education, and other sectors.</p>
+            </div>
+            
+            <div class="card">
+                <h4 style="margin-bottom: 1rem;">How do you ensure data security and privacy?</h4>
+                <p style="color: var(--text-secondary); line-height: 1.6;">We implement enterprise-grade security measures, comply with industry standards (HIPAA, GDPR), and use privacy-preserving techniques to protect your sensitive data.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div style="background: var(--gradient); color: white; padding: 4rem 2rem; border-radius: 1rem; text-align: center;">
+            <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1rem;">Ready to Get Started?</h2>
+            <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Join over 100 companies that trust SEEN IT to deliver AI solutions that drive real business value.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#contact-form" class="btn" style="background: white; color: var(--primary-color);">Start Your Project</a>
+                <a href="products.html" class="btn" style="border: 2px solid white; color: white; background: transparent;">Explore Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SEEN IT Pvt Ltd</h4>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">AI Built for the Real World</p>
+                <p>📍 Pune, India</p>
+                <p>📧 contact@seenit.ai</p>
+                <p>☎️ +91 98765 43210</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Solutions</h4>
+                <a href="solutions.html">Healthcare AI</a>
+                <a href="solutions.html">Finance AI</a>
+                <a href="solutions.html">Enterprise AI</a>
+                <a href="solutions.html">Custom Development</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Products</h4>
+                <a href="products.html">Diagnostica</a>
+                <a href="products.html">HUMB Intuition</a>
+                <a href="solutions.html">AI Agents</a>
+                <a href="solutions.html">Creative AI</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Company</h4>
+                <a href="about.html">About Us</a>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="contact.html">Contact</a>
+                <a href="#">Careers</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 SEEN IT Pvt. Ltd. | All Rights Reserved.</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="#" style="color: var(--text-secondary);">Privacy Policy</a> | 
+                <a href="#" style="color: var(--text-secondary);">Terms of Service</a> | 
+                <a href="#" style="color: var(--text-secondary);">Cookie Policy</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

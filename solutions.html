@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Solutions - SEEN IT | Healthcare, Finance & Enterprise AI</title>
+    <meta name="description" content="Discover SEEN IT's comprehensive AI solutions for healthcare, finance, and enterprise automation. Custom AI agents, creative solutions, and industry-specific platforms.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">SEEN IT</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="solutions.html" class="active">Solutions</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="case-studies.html">Case Studies</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+                <a href="contact.html" class="btn btn-primary">Request a Demo</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>AI Solutions for Every Industry</h1>
+                <p>From healthcare diagnostics to financial trading, we build AI solutions that solve real-world problems. Explore our comprehensive suite of AI services designed to transform your business operations.</p>
+                <div class="hero-actions">
+                    <a href="#healthcare" class="btn btn-primary">Healthcare AI</a>
+                    <a href="#finance" class="btn btn-outline">Finance AI</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1558346490-a72e53ae2d4f?w=800&h=600&auto=format&fit=crop&q=80" alt="AI Solutions" class="animate-on-scroll">
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Overview -->
+    <section class="section">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 class="section-title">Our AI Solution Categories</h2>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto; padding: 0 20px;">We specialize in building AI solutions across multiple industries, each designed with deep domain expertise and cutting-edge technology.</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&auto=format&fit=crop&q=80" alt="Healthcare AI">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">🏥</div>
+                    <h3>Healthcare AI</h3>
+                    <p>Advanced diagnostic tools, patient monitoring systems, and medical imaging analysis powered by AI.</p>
+                    <a href="#healthcare" class="btn btn-outline">Explore Healthcare</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=300&auto=format&fit=crop&q=80" alt="Finance AI">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">💰</div>
+                    <h3>Finance AI</h3>
+                    <p>Trading algorithms, risk assessment, fraud detection, and financial analytics solutions.</p>
+                    <a href="#finance" class="btn btn-outline">Explore Finance</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=400&h=300&auto=format&fit=crop&q=80" alt="AI Agents">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">🤖</div>
+                    <h3>AI Agents</h3>
+                    <p>Custom intelligent agents for automation, customer service, and business process optimization.</p>
+                    <a href="#ai-agents" class="btn btn-outline">Explore AI Agents</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1617791160536-598cf32026fb?w=400&h=300&auto=format&fit=crop&q=80" alt="Creative AI">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon">🎨</div>
+                    <h3>Creative AI</h3>
+                    <p>Content generation, design automation, and creative workflow enhancement tools.</p>
+                    <a href="#creative-ai" class="btn btn-outline">Explore Creative AI</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Healthcare AI Solutions -->
+    <section id="healthcare" class="section" style="background: var(--surface-color);">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+            <div>
+                <div style="display: inline-block; background: var(--gradient); color: white; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.9rem; margin-bottom: 1rem;">Healthcare AI</div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Transforming Healthcare with AI</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 2rem; padding: 0 20px;">Our healthcare AI solutions combine medical expertise with cutting-edge technology to improve patient outcomes, reduce costs, and enhance clinical decision-making.</p>
+                <a href="products.html#diagnostica" class="btn btn-primary">View Diagnostica</a>
+            </div>
+            
+            <div class="card">
+                <h3>Healthcare Impact</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">100+</h4>
+                        <p>Clinics Served</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">40%</h4>
+                        <p>Faster Diagnosis</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">30%</h4>
+                        <p>Cost Reduction</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">95%</h4>
+                        <p>Accuracy Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🔬</div>
+                <h4>Medical Imaging Analysis</h4>
+                <p>AI-powered analysis of X-rays, MRIs, and CT scans for faster, more accurate diagnostics.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h4>Patient Data Analytics</h4>
+                <p>Comprehensive analysis of patient records, symptoms, and treatment outcomes.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🎯</div>
+                <h4>Personalized Treatment</h4>
+                <p>AI-driven treatment recommendations based on patient history and medical evidence.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h4>Telemedicine Integration</h4>
+                <p>Seamless integration with telemedicine platforms for remote patient monitoring.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Finance AI Solutions -->
+    <section id="finance" class="section">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+            <div class="card">
+                <h3>Finance Impact</h3>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">1M+</h4>
+                        <p>Signals Daily</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">22%</h4>
+                        <p>Higher ROI</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">15%</h4>
+                        <p>Risk Reduction</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 0.5rem;">24/7</h4>
+                        <p>Market Monitoring</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div>
+                <div style="display: inline-block; background: var(--gradient); color: white; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.9rem; margin-bottom: 1rem;">Finance AI</div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Intelligent Financial Solutions</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 2rem; padding: 0 20px;">Our finance AI solutions leverage advanced algorithms to analyze market data, predict trends, and optimize trading strategies for maximum returns with minimized risk.</p>
+                <a href="products.html#humb" class="btn btn-primary">View HUMB Intuition</a>
+            </div>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h4>Algorithmic Trading</h4>
+                <p>Advanced trading algorithms that process market signals and execute optimal trades automatically.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🛡️</div>
+                <h4>Risk Management</h4>
+                <p>Sophisticated risk assessment and portfolio optimization to protect investments.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔍</div>
+                <h4>Market Analysis</h4>
+                <p>Real-time analysis of market trends, sentiment, and blockchain activity for informed decisions.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🚨</div>
+                <h4>Fraud Detection</h4>
+                <p>AI-powered fraud detection systems to protect financial transactions and user accounts.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Agents Solutions -->
+    <section id="ai-agents" class="section" style="background: var(--surface-color);">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <div style="display: inline-block; background: var(--gradient); color: white; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.9rem; margin-bottom: 1rem;">AI Agents</div>
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Custom AI Agents for Business Automation</h2>
+            <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto; padding: 0 20px;">Build intelligent agents that understand your business processes and automate complex workflows with human-like decision making.</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">💬</div>
+                <h4>Customer Service Agents</h4>
+                <p>AI-powered chatbots and virtual assistants that provide 24/7 customer support with natural language understanding.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Multi-language support</li>
+                    <li>Context-aware conversations</li>
+                    <li>Seamless human handoff</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📋</div>
+                <h4>Process Automation Agents</h4>
+                <p>Intelligent agents that automate repetitive business processes, data entry, and workflow management.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Document processing</li>
+                    <li>Data validation</li>
+                    <li>Workflow orchestration</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h4>Analytics Agents</h4>
+                <p>AI agents that continuously monitor business metrics, generate insights, and provide actionable recommendations.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Real-time monitoring</li>
+                    <li>Predictive analytics</li>
+                    <li>Automated reporting</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h4>Security Agents</h4>
+                <p>Intelligent security agents that monitor systems, detect threats, and respond to security incidents automatically.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Threat detection</li>
+                    <li>Incident response</li>
+                    <li>Compliance monitoring</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative AI Solutions -->
+    <section id="creative-ai" class="section">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <div style="display: inline-block; background: var(--gradient); color: white; padding: 0.5rem 1rem; border-radius: 2rem; font-size: 0.9rem; margin-bottom: 1rem;">Creative AI</div>
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">AI-Powered Creative Solutions</h2>
+            <p style="font-size: 1.1rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto; padding: 0 20px;">Enhance your creative workflows with AI tools that generate content, automate design processes, and boost creative productivity.</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">✍️</div>
+                <h4>Content Generation</h4>
+                <p>AI-powered content creation for blogs, social media, marketing materials, and technical documentation.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Blog post generation</li>
+                    <li>Social media content</li>
+                    <li>Product descriptions</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h4>Design Automation</h4>
+                <p>Automated design generation for logos, banners, presentations, and marketing materials.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Logo design</li>
+                    <li>Banner creation</li>
+                    <li>Brand consistency</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">🎬</div>
+                <h4>Video & Audio AI</h4>
+                <p>AI-powered video editing, audio enhancement, and multimedia content creation tools.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Video editing</li>
+                    <li>Audio enhancement</li>
+                    <li>Subtitle generation</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">📝</div>
+                <h4>Writing Assistance</h4>
+                <p>AI writing tools for grammar checking, style improvement, and content optimization.</p>
+                <ul style="margin-top: 1rem; color: var(--text-secondary);">
+                    <li>Grammar correction</li>
+                    <li>Style enhancement</li>
+                    <li>SEO optimization</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Implementation Process -->
+    <section class="section" style="background: var(--surface-color);">
+        <div style="text-align: center; margin-bottom: 4rem;">
+            <h2 class="section-title">Our Implementation Process</h2>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto; padding: 0 20px;">We follow a proven methodology to ensure successful AI implementation that delivers measurable results.</p>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+            <div style="text-align: center;">
+                <div style="margin-bottom: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=300&h=200&auto=format&fit=crop&q=80" alt="Discovery Analysis" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0.5rem; margin-bottom: 1rem;">
+                </div>
+                <div style="width: 60px; height: 60px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: bold;">1</div>
+                <h4>Discovery & Analysis</h4>
+                <p style="color: var(--text-secondary);">We analyze your business needs, data, and objectives to design the optimal AI solution.</p>
+            </div>
+            
+            <div style="text-align: center;">
+                <div style="margin-bottom: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=300&h=200&auto=format&fit=crop&q=80" alt="Prototype Development" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0.5rem; margin-bottom: 1rem;">
+                </div>
+                <div style="width: 60px; height: 60px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: bold;">2</div>
+                <h4>Prototype Development</h4>
+                <p style="color: var(--text-secondary);">We build and test a working prototype to validate the solution and gather feedback.</p>
+            </div>
+            
+            <div style="text-align: center;">
+                <div style="margin-bottom: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=300&h=200&auto=format&fit=crop&q=80" alt="Full Implementation" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0.5rem; margin-bottom: 1rem;">
+                </div>
+                <div style="width: 60px; height: 60px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: bold;">3</div>
+                <h4>Full Implementation</h4>
+                <p style="color: var(--text-secondary);">We deploy the complete solution with proper integration, testing, and performance optimization.</p>
+            </div>
+            
+            <div style="text-align: center;">
+                <div style="margin-bottom: 1rem;">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=300&h=200&auto=format&fit=crop&q=80" alt="Training Support" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0.5rem; margin-bottom: 1rem;">
+                </div>
+                <div style="width: 60px; height: 60px; background: var(--gradient); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; color: white; font-size: 1.5rem; font-weight: bold;">4</div>
+                <h4>Training & Support</h4>
+                <p style="color: var(--text-secondary);">We provide comprehensive training and ongoing support to ensure successful adoption.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+        <div style="background: var(--gradient); color: white; padding: 4rem 2rem; border-radius: 1rem; text-align: center;">
+            <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1rem;">Ready to Transform Your Business with AI?</h2>
+            <p style="font-size: 1.2rem; opacity: 0.9; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; padding: 0 20px;">Let's discuss how our AI solutions can solve your specific challenges and drive measurable results for your organization.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn" style="background: white; color: var(--primary-color);">Schedule Consultation</a>
+                <a href="case-studies.html" class="btn" style="border: 2px solid white; color: white; background: transparent;">View Case Studies</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SEEN IT Pvt Ltd</h4>
+                <p style="color: var(--text-secondary); margin-bottom: 1rem;">AI Built for the Real World</p>
+                <p>📍 Pune, India</p>
+                <p>📧 contact@seenit.ai</p>
+                <p>☎️ +91 98765 43210</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Solutions</h4>
+                <a href="#healthcare">Healthcare AI</a>
+                <a href="#finance">Finance AI</a>
+                <a href="#ai-agents">AI Agents</a>
+                <a href="#creative-ai">Creative AI</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="case-studies.html">Case Studies</a>
+                <a href="blog.html">Blog</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter (X)</a>
+                <a href="#">GitHub</a>
+                <a href="#">Discord</a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 SEEN IT Pvt. Ltd. | All Rights Reserved.</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="#" style="color: var(--text-secondary);">Privacy Policy</a> | 
+                <a href="#" style="color: var(--text-secondary);">Terms of Service</a> | 
+                <a href="#" style="color: var(--text-secondary);">Ethical AI Policy</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
